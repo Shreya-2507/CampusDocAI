@@ -1,0 +1,201 @@
+Question_ID,Category,Question,Expected_Answer,Source_PDF_Page,Actual_Answer,Response_Time_Seconds,Status,Correctness_Score,Hallucination_Flag,Evaluation_Notes
+E01,Easy,What is the total credit requirement for the complete programme?,163 credits,15,"The total credit requirement for the complete program is **163 credits**, as specified in the document. This is explicitly stated on page 15 of the university_curriculum.pdf.",20.16,Success,,,
+E02,Easy,How many courses are included in the Basic Science category?,5 courses,17,"The passage directly stating the number of Basic Science Courses is found in **university_curriculum.pdf, PDF Page 15**. It specifies:  
+**""Number of Basic Sciences Courses: 5""**.  
+
+**Answer:** 5 courses.",26.33,Success,,,
+E03,Easy,How many total credits are assigned to Basic Science courses?,23 credits,17,"The passage directly stating the total credits for Basic Science courses is found in **university_curriculum.pdf, PDF Page: 15**. It explicitly mentions:  
+**""Breakup of credits as given: Basic Science Courses 23""**.  
+
+**Answer:** 23 credits.",20.46,Success,,,
+E04,Easy,What percentage of marks is assigned to internal assessment?,40%,21,"The passage most directly answering the question is: **""The weightage of Internal assessment is 40% and for End Semester Exam is 60%""** (Document: university_curriculum.pdf, PDF Page: 21).  
+
+**Answer:** 40% of marks are assigned to internal assessment.",20.27,Success,,,
+E05,Easy,What is the minimum passing requirement for internal assessment and end-semester examination?,"At least 40% in each, separately.",21,"The minimum passing requirement for internal assessment and end-semester examination is **40% marks individually**. This is explicitly stated in the passage: *""obtain at least 40% marks individually both in internal assessment and end semester exams to pass.""*  
+Document: university_curriculum.pdf, PDF Page: 21.",21.96,Success,,,
+E06,Easy,What subjects are taught in Semester II?,Chemistry-I; Mathematics-II (Mathematical Foundation of Data Science); Programming for Problem Solving; English; Workshop/Manufacturing Practices; Universal Human Values-II.,25,"Semester II includes the following courses:
+
+1. **BS102 Chemistry-I**
+   - Lecture hours: 3
+   - Tutorial hours: 1
+   - Practical hours: 3
+   - Credits: 5.5
+
+2. **BS104 Mathematics –II (Mathematical foundation of Data Science)**
+   - Lecture hours: 3
+   - Tutorial hours: 1
+   - Practical hours: 0
+   - Credits: 4
+
+3. **ES102 Programming for Problem Solving**
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 4
+   - Credits: 5
+
+4. **HS102 English**
+   - Lecture hours: 2
+   - Tutorial hours: 0
+   - Practical hours: 2
+   - Credits: 3
+
+5. **ES104 Workshop/Manufacturing Practices**
+   - Lecture hours: 1
+   - Tutorial hours: 0
+   - Practical hours: 4
+   - Credits: 3
+
+6. **HSMC(H-102) Universal Human Values-II: Understanding Harmony And Ethical Human Conduct**
+   - Lecture hours: 2
+   - Tutorial hours: 1
+   - Practical hours: 0
+   - Credits: 3
+
+Source: documents/university_curriculum.pdf, PDF page 25.",1.19,Success,,,
+E07,Easy,What subjects are taught in Semester V?,Programming with Large Datasets Lab; Introduction to IoT and Embedded Computing; Applied AI; Professional Elective-I; Open Elective-I; Entrepreneurship and Startups; Indian Constitution; Summer Internship-I.,26,"Semester V includes the following courses:
+
+1. **PC301 Programming with Large datasets lab**
+   - Weekly hours: 4
+   - Lecture hours: 1
+   - Tutorial hours: 0
+   - Practical hours: 3
+   - Credits: 2.5
+
+2. **PC303 Introduction to IoT and Embedded Computing**
+   - Weekly hours: 6
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 3
+   - Credits: 4.5
+
+3. **PC305 Applied AI**
+   - Weekly hours: 6
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 3
+   - Credits: 4.5
+
+4. **XXNNN Professional Elective -I**
+   - Weekly hours: 3
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 3
+
+5. **XXNNN Open Elective - I**
+   - Weekly hours: 3
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 3
+
+6. **HS301 Entrepreneurship and Startups**
+   - Weekly hours: 3
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 3
+
+7. **AU301 Indian Constitution**
+   - Weekly hours: 3^
+   - Lecture hours: 3^
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 0
+
+8. **EEC301 Summer Internship – I**
+   - Lecture hours: -
+   - Tutorial hours: -
+   - Practical hours: -
+   - Credits: 1.5
+
+Source: documents/university_curriculum.pdf, PDF page 26.",0.62,Success,,,
+E08,Easy,What subjects are taught in Semester VIII?,Professional Elective-V; Professional Elective-VI; Open Elective-V; Project-II.,27,"Semester VIII includes the following courses:
+
+1. **XXNNN Professional Elective – V**
+   - Weekly hours: 3
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 3
+
+2. **XXNNN Professional Elective - VI**
+   - Weekly hours: 3
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 3
+
+3. **XXNNN Open Elective - V**
+   - Weekly hours: 3
+   - Lecture hours: 3
+   - Tutorial hours: 0
+   - Practical hours: 0
+   - Credits: 3
+
+4. **EEC402 Project – II**
+   - Lecture hours: -
+   - Tutorial hours: -
+   - Practical hours: -
+   - Credits: 7
+
+Source: documents/university_curriculum.pdf, PDF page 27.",0.79,Success,,,
+E09,Easy,What is the course code for Applied AI?,PC305,106,"The course code for Applied AI is **XXNNN**, as specified in the document for Professional Elective I and Open Elective I (PDF Page 106).",26.84,Success,,,
+E10,Easy,Are Audit courses credit-bearing or non-credit courses?,Audit courses are mandatory non-credit courses.,20,"The passage directly answering the question is: **""Note: These are mandatory non-credit courses.""** (Document: university_curriculum.pdf, PDF Page: 20).  
+
+**Answer:** Audit courses are non-credit courses.",16.41,Success,,,
+H01,Hard,Which major topics are covered under sequences and series in the mathematics curriculum?,"Convergence tests; power series; Taylor series; series for exponential, trigonometric and logarithmic functions; Fourier series including half-range sine and cosine series; Parseval's theorem.",40,"The major topics covered under sequences and series in the mathematics curriculum are:  
+- **Convergence of sequences and series**  
+- **Tests for convergence**  
+- **Power series**  
+- **Taylor's series**  
+- **Series for exponential, trigonometric, and logarithmic functions**  
+- **Fourier series** (including half-range sine and cosine series and Parseval’s theorem).  
+
+This information is directly supported by the passage on **university_curriculum.pdf, PDF Page 40**.",34.35,Success,,,
+H02,Hard,"Which programming abilities are expected regarding branching, iteration and recursion?","Students should implement conditional branching, iteration and recursion, test and execute programs, correct syntax and logical errors, and decompose problems into functions using divide and conquer.",60,"The passage most directly answering the question is: **""To test and execute the programs and correct syntax and logical errors. • To implement conditional branching, iteration and recursion.""**  
+This explicitly states that students are expected to implement conditional branching, iteration, and recursion.  
+
+**Document:** university_curriculum.pdf, **PDF Page: 60**",29.88,Success,,,
+H03,Hard,What statistical skills should students develop for analysing data?,"Use appropriate statistical methods to collect, organise, display and analyse relevant data, identify misuse of statistics, and apply graphical methods.",77,"The passage most directly answering the question is: **""Data science workflow, Automated methods for data collection, Data and Visualization Models, Data wrangling and cleaning, Exploratory data analysis, Dimensionality Reduction. Building and evaluation of models for: Association Analysis, Recommendation Systems, Time-series data, Text Analysis. Visualization Software and Tools, Visualization Design, Multidimensional Data, Graphical Perception, Interaction""** (Document: university_curriculum.pdf, PDF Page: 94).  
+
+**Answer:** Students should develop skills in data wrangling, cleaning, exploratory data analysis, hypothesis building, and visualization techniques, as these are core components of the data science workflow emphasized in the curriculum.",92.21,Success,,,
+H04,Hard,Which digital circuit concepts are included in the FPGA and HDL course?,Logic gates; Boolean algebra; gate-level minimisation; adders; comparators; multiplexers; decoders and encoders; latches; flip-flops; registers; memory.,78,"The passage from **university_curriculum.pdf, PDF Page: 77** lists the digital circuit concepts included in the FPGA and HDL course. These concepts include:  
+- Combinational Circuits (e.g., Logic gates, Boolean Algebra, gate-level minimization)  
+- Sequential Circuits (e.g., State tables, Shift registers, Counters)  
+- Data storage elements (Latches, Flip-Flops, Registers, Memory)  
+- Applications of circuits (Adders, Comparators, Multiplexers, Decoders/Encoders)  
+- Timing in sequential circuits  
+
+Document: university_curriculum.pdf, PDF Page: 77",32.94,Success,,,
+H05,Hard,What are the expected learning outcomes of the Verilog course?,Describe combinational and sequential circuits using Verilog; describe circuits using behavioural and structural paradigms; test circuits using test benches.,79,"The expected learning outcomes of the Verilog course are outlined in the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (PDF Page 79):  
+1. Describe basic Combinational and Sequential circuits using Verilog;  
+2. Describe the circuits in behavioral and structural paradigm;  
+3. Test the circuits using test benches;  
+4. Synthesize the Verilog models on FPGAs (using standard CAD software) and test the implementations.",23.71,Success,,,
+H06,Hard,Which application areas of artificial intelligence are covered in the Applied AI course?,Speech analytics; graph analytics; image analytics; video analytics; natural language processing. Corresponding tools are used in laboratory work.,106,"The passage directly states that the Applied AI course covers applications such as Speech analytics, graph analytics, Image Analytics, Video Analytics, and Natural Language Processing.  
+
+**Document:** university_curriculum.pdf, PDF Page: 106",19.04,Success,,,
+H07,Hard,Which machine learning topics are included in the Data Mining curriculum?,"Matrix factorisation and completion; generative models; evaluation of machine learning algorithms and model selection; ensemble methods such as boosting, bagging and random forests; sparse modelling; deep learning and feature representation learning.",96,"The passage most directly answering the question is:  
+**university_curriculum.pdf, PDF Page: 127**  
+*Course Objective: This course will discuss the techniques for data mining from large amounts of data. Students would be taught how in the modern industry, data from its operations and customers are mined for gaining business insight. Data mining is an interdisciplinary topic involving, databases, machine learning and algorithms. The course will explain the basic algorithms like data pre-processing, association rules, classification, clustering, sequence mining and visualization. It will also explain implementations in open-source software. Finally, case studies on industrial*  
+
+**Key machine learning topics included:**  
+1. Data pre-processing  
+2. Association rules  
+3. Classification  
+4. Clustering  
+5. Sequence mining  
+6. Visualization  
+
+These topics are explicitly listed in the Data Mining curriculum (PDF Page 127).",26.87,Success,,,
+H08,Hard,Which database and distributed processing concepts are included in the curriculum?,"Relational databases; database normalisation; limitations of relational databases; structured and unstructured data; distributed models such as MapReduce, Dataflow and Vertex-centric models; NoSQL storage and querying.",97,"The curriculum includes database concepts such as relational databases and NoSQL datasets, along with distributed processing concepts like MapReduce, Dataflow, and Vertex-centric models. These are explicitly mentioned in the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (AI&DS) on PDF Page 97.",19.68,Success,,,
+H09,Hard,What statistical and probability skills are included in the course outcomes of Mathematics III (Probability and Statistics)?,"Identifying misuse of statistics; collecting, organising, displaying and analysing data; graphical methods; frequency distributions; combinations and permutations; probability rules; probability distributions; normal distribution; statistical estimation including mean, variance, standard deviation and proportions.",76-77,"The course outcomes of Mathematics III (Probability and Statistics) include statistical skills such as identifying misuses of statistics, applying graphical methods (e.g., histograms, frequency polygons, pie charts, box-and-whisker plots), and constructing frequency distributions. Probability skills involve applying basic concepts, calculating combinations/permutations, and using rules of probability (addition, conditional, multiplication).  
+
+Passage cited: *university_curriculum.pdf, PDF Page 76* (statistical methods) and *university_curriculum.pdf, PDF Page 77* (probability concepts).",32.04,Success,,,
+H10,Hard,What practical areas of IoT software development are covered in the curriculum?,Applications of IoT and case studies; software development systems; embedded software; programming environments for IoT software development.,105,"The passage most directly answering the question is: **university_curriculum.pdf, PDF Page: 105**. It lists practical areas including **Home Automation (e.g., Smart Lighting), City Applications (e.g., Smart Parking, Smart Lighting), Environment (e.g., Pollution Monitoring, Weather Monitoring), and Agriculture (e.g., Smart Irrigation)**.",17.17,Success,,,
+U01,Unanswerable,What percentage of students from this university were placed last year?,The document does not provide placement statistics.,Not available,I could not find this information in the provided document.,17.15,Success,,,
+U02,Unanswerable,What is the annual hostel fee at this university?,The document does not provide hostel fee information.,Not available,I could not find this information in the provided document.,16.42,Success,,,
+U03,Unanswerable,Who is the current principal of this university?,The document does not identify the current principal.,Not available,I could not find this information in the provided document.,16.4,Success,,,
+U04,Unanswerable,What is the average salary package offered to graduates of this university?,The document does not provide salary or package statistics.,Not available,I could not find this information in the provided document.,15.95,Success,,,
+U05,Unanswerable,How many students are currently enrolled at this university?,The document does not provide current student enrolment figures.,Not available,I could not find this information in the provided document.,15.4,Success,,,

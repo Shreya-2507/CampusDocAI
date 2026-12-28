@@ -1,0 +1,5 @@
+{
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "total_chunks": 594,
+    "embedding_dimensions": 384
+}
